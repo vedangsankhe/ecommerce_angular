@@ -1,0 +1,238 @@
+{
+  "seller": [
+    {
+      "id": "3709",
+      "name": "Vedang Sankhe",
+      "email": "vedang@seller.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "f8ed",
+      "name": "Sam Sankhe",
+      "email": "sam@seller.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "e342",
+      "name": "bruce",
+      "password": "abc@123",
+      "email": "bruce@test.com"
+    },
+    {
+      "id": "b73d",
+      "name": "alena",
+      "password": "abc@123",
+      "email": "alena@test.com"
+    },
+    {
+      "id": "2c6f",
+      "name": "vedang",
+      "password": "abc@123",
+      "email": "vedang@test.com"
+    },
+    {
+      "id": "832c",
+      "name": "Sam Sankhe",
+      "email": "sam@seller.com",
+      "password": "abc@123"
+    },
+    {
+      "id": "1b44",
+      "name": "John",
+      "password": "abc@123",
+      "email": "john@test.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "7290",
+      "name": "samsung m40",
+      "price": "499",
+      "color": "black",
+      "category": "mobile",
+      "description": "a Samsung product",
+      "image": "https://www.gorevizon.com/wp-content/uploads/2020/01/sam1.jpg"
+    },
+    {
+      "id": "eca6",
+      "name": "iphone 14",
+      "price": "100000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "Iphone mobile",
+      "image": "https://www.gorevizon.com/wp-content/uploads/2020/01/sam1.jpg"
+    },
+    {
+      "id": "9413",
+      "name": "Samsung Phone",
+      "price": "120000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "A nice smartphone",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/3/2021/01/Galaxy_A53-5G_Awesome_White-1024x682-7feda39.jpg?quality=90&fit=620,413"
+    },
+    {
+      "id": "2501",
+      "name": "Nike shoes ",
+      "price": "2000",
+      "color": "Grey",
+      "category": "Shoes",
+      "description": "Good shoes",
+      "image": "https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco/e783e052-9360-4afb-adb8-c4e9c0f5db07/NIKE+AIR+MAX+NUAXIS.png"
+    },
+    {
+      "id": "451f",
+      "name": "apple",
+      "price": "60000",
+      "color": "Grey",
+      "category": "mobile",
+      "description": "A smartphone",
+      "image": "https://m.media-amazon.com/images/I/71v2jVh6nIL._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "ce08",
+      "name": "Smartwach",
+      "price": "2000",
+      "color": "black",
+      "category": "smartwatch",
+      "description": "A good smartwatch",
+      "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/303131_0_mrps0p.png?tr=w-640"
+    },
+    {
+      "id": "f57e",
+      "name": "Earbuds",
+      "price": "1000",
+      "color": "Black",
+      "category": "TWS",
+      "description": "wireless earbuds",
+      "image": "https://m.media-amazon.com/images/I/61FUkmZwb8L._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "3668",
+      "name": "Mouse",
+      "price": "800",
+      "color": "Red",
+      "category": "Mouse",
+      "description": "good mouse",
+      "image": "https://jetlaptechnologies.com/wp-content/uploads/2023/07/zeb-transformer-M-pic2_1024x1024.webp"
+    }
+  ],
+  "users": [
+    {
+      "name": "Vedang",
+      "email": "vedang@dev.com",
+      "password": "abc@123",
+      "id": 1
+    },
+    {
+      "name": "Peter",
+      "email": "peter@user.com",
+      "password": "abc@123",
+      "id": 2
+    },
+    {
+      "name": "tony",
+      "email": "tony@user.com",
+      "password": "abc123",
+      "id": 3
+    },
+    {
+      "name": "bruce",
+      "email": "bruce@user.com",
+      "password": "abc123",
+      "id": 4
+    },
+    {
+      "name": "vinay",
+      "email": "vinay@user.com",
+      "password": "abc@123",
+      "id": 5
+    }
+  ],
+  "cart": [
+    {
+      "name": "Smartwach",
+      "price": "2000",
+      "color": "black",
+      "category": "smartwatch",
+      "description": "A good smartwatch",
+      "image": "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Wearable%20Devices/Images/303131_0_mrps0p.png?tr=w-640",
+      "quantity": 1,
+      "productId": "ce08",
+      "userId": null,
+      "id": 3
+    },
+    {
+      "name": "Samsung Phone",
+      "price": "120000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "A nice smartphone",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/3/2021/01/Galaxy_A53-5G_Awesome_White-1024x682-7feda39.jpg?quality=90&fit=620,413",
+      "quantity": 1,
+      "productId": "9413",
+      "userId": null,
+      "id": 4
+    },
+    {
+      "name": "Samsung Phone",
+      "price": "120000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "A nice smartphone",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/3/2021/01/Galaxy_A53-5G_Awesome_White-1024x682-7feda39.jpg?quality=90&fit=620,413",
+      "quantity": 1,
+      "userId": 1,
+      "productId": "9413",
+      "id": 6
+    },
+    {
+      "name": "Samsung Phone",
+      "price": "120000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "A nice smartphone",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/3/2021/01/Galaxy_A53-5G_Awesome_White-1024x682-7feda39.jpg?quality=90&fit=620,413",
+      "quantity": 1,
+      "userId": 1,
+      "productId": "9413",
+      "id": 10
+    },
+    {
+      "name": "Samsung Phone",
+      "price": "120000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "A nice smartphone",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/3/2021/01/Galaxy_A53-5G_Awesome_White-1024x682-7feda39.jpg?quality=90&fit=620,413",
+      "quantity": 1,
+      "productId": "9413",
+      "userId": 1,
+      "id": 14
+    },
+    {
+      "name": "iphone 14",
+      "price": "100000",
+      "color": "Black",
+      "category": "mobile",
+      "description": "Iphone mobile",
+      "image": "https://www.gorevizon.com/wp-content/uploads/2020/01/sam1.jpg",
+      "quantity": 1,
+      "productId": "eca6",
+      "userId": 1,
+      "id": 15
+    },
+    {
+      "name": "samsung m40",
+      "price": "499",
+      "color": "black",
+      "category": "mobile",
+      "description": "a Samsung product",
+      "image": "https://www.gorevizon.com/wp-content/uploads/2020/01/sam1.jpg",
+      "quantity": 1,
+      "productId": "7290",
+      "userId": 1,
+      "id": 16
+    }
+  ]
+}
